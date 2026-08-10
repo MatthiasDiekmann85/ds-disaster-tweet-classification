@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments and editors
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Source data is downloaded separately
+data/*
+!data/README.md
+
+# Generated runs and model files
+artifacts/
+*.joblib
+*.pkl
+
+# Private course and export files
+Bewertung.txt
+artifacts_export.zip
+*_Arbeitsstand.ipynb
+
+# Operating system
+.DS_Store
+Thumbs.db

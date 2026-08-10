@@ -1,0 +1,47 @@
+{
+  "run": {
+    "id": "2026-02-27_113239_0e1ec8",
+    "python": "3.12.12",
+    "seed": 42,
+    "holdout_fraction": 0.2,
+    "cv_folds": 5,
+    "optimization_metric": "recall"
+  },
+  "dataset": {
+    "raw_rows": 7613,
+    "rows_after_deduplication": 7485,
+    "train_rows": 5988,
+    "holdout_rows": 1497
+  },
+  "model": {
+    "vectorizer": "Bag of Words, word n-grams (1, 2)",
+    "classifier": "LogisticRegression",
+    "decision_threshold": 0.3268,
+    "best_parameters": {
+      "clf__C": 0.5,
+      "clf__class_weight": "balanced",
+      "vec__max_df": 0.9,
+      "vec__min_df": 3
+    }
+  },
+  "cross_validation": {
+    "baseline_recall_mean": 0.6952941176470588,
+    "baseline_recall_std": 0.0329878287761774,
+    "tuned_recall_mean": 0.7321568627450981
+  },
+  "oof_threshold_selection": {
+    "recall_target_1": 0.8012,
+    "precision_target_1": 0.7079,
+    "accuracy": 0.7747
+  },
+  "holdout": {
+    "precision_target_1": 0.6469135802469136,
+    "recall_target_1": 0.8213166144200627,
+    "f1_target_1": 0.7237569060773481,
+    "accuracy": 0.7327989311957248,
+    "confusion_matrix": [
+      [573, 286],
+      [114, 524]
+    ]
+  }
+}
