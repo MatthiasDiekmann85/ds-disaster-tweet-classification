@@ -1,5 +1,7 @@
 # Disaster Tweet Classification
 
+![Tests](https://github.com/MatthiasDiekmann85/disaster-tweet-classification/actions/workflows/tests.yml/badge.svg)
+
 Dieses NLP-Projekt klassifiziert englischsprachige Tweets danach, ob sie sich auf ein reales Katastrophenereignis beziehen (`target=1`) oder nicht (`target=0`). Der Schwerpunkt liegt auf einer nachvollziehbaren, leakage-armen Modellierung und auf hohem Recall für die positive Klasse, damit möglichst wenige echte Katastrophenmeldungen übersehen werden.
 
 ## Ergebnis
@@ -34,6 +36,10 @@ Der niedrigere Klassifikationsschwellwert von `0,3268` erreicht das festgelegte 
 
 ```text
 .
+├── .github/
+│   └── workflows/
+│       └── tests.yml
+├── LICENSE
 ├── notebooks/
 │   └── nlp_disaster_tweets.ipynb
 ├── data/
