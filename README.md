@@ -86,4 +86,3 @@ Die Daten unterliegen den Wettbewerbsbedingungen von Kaggle, die keine Weitergab
 - Kurze Tweets liefern oft zu wenig Kontext; Begriffe wie *fire* oder *explosion* können wörtlich oder metaphorisch gemeint sein.
 - Der Recall-Fokus reduziert False Negatives, erzeugt aber mehr Fehlalarme.
 - Die Schwellenwahl erfüllt ein vorab definiertes Recall-Ziel, ersetzt jedoch keine fachliche Kostenmatrix oder Kalibrierungsanalyse.
-- Das Notebook bildet den finalen Colab-Projektstand ab und ist noch kein produktiver Inferenzdienst.
