@@ -54,9 +54,7 @@ Der niedrigere Klassifikationsschwellwert von `0,3268` erreicht das festgelegte 
 └── requirements.txt
 ```
 
-Das Notebook ist der vollständig ausgeführte finale Projektstand aus Google Colab. Private Kursunterlagen, Arbeitsstände, Bewertungsfeedback, Rohdaten und zeilenweise Vorhersagen sind bewusst nicht Teil dieses öffentlichen Projektordners.
-
-Für die Portfolio-Fassung wurden ausschließlich ein kursinterner Download-Link und sieben gespeicherte Tabellenausgaben mit einzelnen Tweets beziehungsweise zeilenweisen Vorhersagen entfernt. Analysecode, Ausführungszähler, aggregierte Ergebnisse und Modellentscheidungen entsprechen dem finalen Projektstand.
+Das Notebook ist der vollständig ausgeführte finale Projektstand. Rohdaten und zeilenweise Vorhersagen sind aus Lizenz- und Datenschutzgründen nicht enthalten.
 
 ## Ausführen
 
@@ -79,7 +77,9 @@ Hinweise zur Datenquelle stehen unter [data/README.md](data/README.md). Das Note
 
 ## Datenquelle
 
-Verwendet wurde der Datensatz der Kaggle-Challenge [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started). Die Daten werden in diesem Repository nicht weiterverteilt.
+Verwendet wurde `train.csv` aus der Kaggle-Challenge [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started). Der Trainingsstand umfasst 7.613 Tweets mit 4.342 negativen und 3.271 positiven Labels.
+
+Die Daten unterliegen den Wettbewerbsbedingungen von Kaggle, die keine Weitergabe vorsehen. Deshalb enthält dieses Repository die Rohdaten nicht. Bezugsweg, Schema und der verwendete Projektstand sind in [data/README.md](data/README.md) dokumentiert.
 
 ## Grenzen
 
