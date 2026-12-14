@@ -51,24 +51,37 @@ Der niedrigere Klassifikationsschwellwert von `0,3268` erreicht das festgelegte 
 │   └── weitere aggregierte Modellvergleiche
 ├── tests/
 │   └── test_repository_contract.py
-└── requirements.txt
+├── .python-version
+├── pyproject.toml
+└── uv.lock
 ```
 
 Das Notebook ist der vollständig ausgeführte finale Projektstand. Rohdaten und zeilenweise Vorhersagen sind aus Lizenz- und Datenschutzgründen nicht enthalten.
 
 ## Ausführen
 
-Die reproduzierbare Referenzumgebung des finalen Runs war Python 3.12.12 mit den in [requirements.txt](requirements.txt) dokumentierten Kernbibliotheken.
+Die Versionsausgabe im finalen Colab-Notebook belegt Python und vier Kernbibliotheken. Für Matplotlib enthält die Ausgabe keine Versionsnummer.
+
+| Komponente | Version | Herkunft |
+| --- | --- | --- |
+| Python | 3.12.12 | belegt |
+| NumPy | 2.0.2 | belegt |
+| pandas | 2.2.2 | belegt |
+| scikit-learn | 1.6.1 | belegt |
+| NLTK | 3.9.1 | belegt |
+| Matplotlib | 3.10.0 | Näherung |
+
+Mit uv die Projektumgebung aus dem Lockfile erstellen, den lokalen Jupyter-Kernel registrieren und die Lesetests ausführen:
 
 ```bash
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
+uv sync --locked
+uv run --locked python -m ipykernel install --user --name ds-nlp-projekt --display-name "DS NLP Projekt (Python 3.12.12)"
+uv run --locked python -B -m unittest discover -s tests -v
 ```
 
-Das Notebook verwendet die Colab-Dateiauswahl. Für eine erneute Ausführung:
+Die erste Codezelle verwendet `google.colab.files` für die Dateiauswahl. Für einen vollständigen Lauf in Colab benötigt NLTK die Ressourcen `punkt`, `punkt_tab`, `stopwords`, `wordnet` und `omw-1.4`.
 
-1. Das Notebook in Google Colab öffnen.
+1. Eine Kopie des Notebooks in Google Colab öffnen.
 2. Den offiziellen Kaggle-Datensatz herunterladen.
 3. Beim Datei-Dialog `train.csv` auswählen.
 4. Alle Zellen von oben nach unten ausführen.
