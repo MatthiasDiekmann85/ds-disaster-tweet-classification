@@ -71,10 +71,16 @@ Die Versionsausgabe im finalen Colab-Notebook belegt Python und vier Kernbibliot
 | NLTK | 3.9.1 | belegt |
 | Matplotlib | 3.10.0 | Näherung |
 
-Mit uv die Projektumgebung aus dem Lockfile erstellen, den lokalen Jupyter-Kernel registrieren und die Lesetests ausführen:
+uv installiert Python 3.12.12 in seiner gemeinsamen Ablage und erstellt die Projektumgebung aus dem Lockfile.
 
 ```bash
+uv python install 3.12.12
 uv sync --locked
+```
+
+Den lokalen Jupyter-Kernel registrieren und die Lesetests ausführen.
+
+```bash
 uv run --locked python -m ipykernel install --user --name ds-nlp-projekt --display-name "DS NLP Projekt (Python 3.12.12)"
 uv run --locked python -B -m unittest discover -s tests -v
 ```
