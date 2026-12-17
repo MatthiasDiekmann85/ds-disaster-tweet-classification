@@ -39,7 +39,6 @@ Der niedrigere Klassifikationsschwellwert von `0,3268` erreicht das festgelegte 
 ├── .github/
 │   └── workflows/
 │       └── tests.yml
-├── LICENSE
 ├── notebooks/
 │   └── nlp_disaster_tweets.ipynb
 ├── data/
