@@ -60,17 +60,6 @@ Das Notebook ist der vollständig ausgeführte finale Projektstand. Rohdaten und
 
 ## Ausführen
 
-Die Versionsausgabe im finalen Colab-Notebook belegt Python und vier Kernbibliotheken. Für Matplotlib enthält die Ausgabe keine Versionsnummer.
-
-| Komponente | Version | Herkunft |
-| --- | --- | --- |
-| Python | 3.12.12 | belegt |
-| NumPy | 2.0.2 | belegt |
-| pandas | 2.2.2 | belegt |
-| scikit-learn | 1.6.1 | belegt |
-| NLTK | 3.9.1 | belegt |
-| Matplotlib | 3.10.0 | Näherung |
-
 uv installiert Python 3.12.12 in seiner gemeinsamen Ablage und erstellt die Projektumgebung aus dem Lockfile.
 
 ```bash
